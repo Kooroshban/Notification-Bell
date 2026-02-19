@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>notification-bell</title>
+  </head>
+  <body class="flex items-center justify-center bg-bg-100 h-screen">
+    <main class="max-w-100 w-full grid -mt-37.5 content-center">
+      <div class="mb-10 text-center">
+        <h1 class="text-text-100 text-[32px] font-black">Notification Bell</h1>
+        <span class="text-text-200 text-[16px]"
+          >Click the bell to see notifications</span
+        >
+      </div>
+      <div class="flex justify-center relative">
+        <button
+        id="btn_seapee"
+          class="relative w-12.5 h-12.5 bg-bg-300 rounded-xl cursor-pointer items-center transition-all shadow-btn text-icon hover:-translate-y-0.5 hover:bg-bg-hover-100 hover:shadow-btn-hover"
+        >
+          <i class="text-2xl fa-solid fa-bell"></i>
+          <span id="bil_bilack" class="absolute -top-1 -right-1 bg-bilblack px-1.5 font-extralight  rounded-full">3</span>
+        </button>
+        <div
+          id="list"
+          class="rounded-xl absolute top-15 bg-bg-300 shadow-bingg transition-all z-50 border-b border-b-border-list opacity-0"
+        >
+          <div class="flex justify-between w-[320px] py-4 px-5 border-b border-b-border-list">
+            <h3 class="text-[18px] font-bold text-text-300">Notifications</h3>
+            <button class="text-text-400">Mark all as read</button>
+          </div>
+          <ul>
+            <li
+            id="list_1"
+             class="border-b border-b-border-list py-4 px-5 kori">
+              <p class="text-text-500 font-medium mb-1 text-[15px]">New message received</p>
+              <p class="text-[13px] text-text-600">2 minutes ago</p>
+            </li>
+            <li
+            id="list_2"
+             class="border-b border-b-border-list py-4 px-5 kori">
+              <p class="text-text-500 font-medium mb-1 text-[15px]">You have a new follower</p>
+              <p class="text-[13px] text-text-600">1 hour ago</p>
+            </li>
+            <li 
+            id="list_3"
+            class="border-b border-b-border-list py-4 px-5 kori">
+              <p class="text-text-500 font-medium mb-1 text-[15px]">Order shipped</p>
+              <p class="text-[13px] text-text-600">3 hours ago</p>
+            </li>
+            <li class="border-b border-b-border-list py-4 px-5">
+              <p class="text-text-500 font-medium mb-1 text-[15px]">Payment received</p>
+              <p class="text-[13px] text-text-600">Yesterday</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
